@@ -1,0 +1,56 @@
+====== The Mover - Overdrive JFET ======
+
+**Criado artesanalmente por:** Prof. Edney Rossi  
+**Categoria:** Overdrive Analógico  
+**DIY | 100% Analógico | Timbre Blues**
+
+===== O que é o The Mover? =====
+''The Mover'' é um pedal de overdrive feito a moda antiga, ponto a ponto estilo old school, com alma valvulada e espírito analógico. Criado por mim, Prof. Edney Rossi, esse pedal nasceu da bancada, do ferro de solda e da vontade de colocar um pouco de **blues vintage**, **rock'n'roll raiz** e aquele **rockabilly crocante** bem no meio do seu timbre.
+
+O circuito usa transistores **JFET**, que se comportam como mini-válvulas eletrônicas (mas sem precisar de 300V e nem esquentar o quarto). O resultado? Um **overdrive suave**, com aquele crunch natural que reage lindamente à sua pegada e ao volume da guitarra — sem truques digitais, só **pura magia analógica**.
+
+-----
+
+===== Por que esse pedal é especial? =====
+🎸 Porque foi feito por quem entende de timbre e ama eletrônica.  
+🔩 Porque é **DIY-friendly**: você pode montar, modificar, experimentar e ainda tirar onda com os amigos.  
+🔥 Porque o som é quente, dinâmico, responde à palhetada como amp valvulado — e ainda cabe no seu pedalboard.  
+🔌 Porque funciona com fonte comum de 9V, mas tem **punch** de gente grande.
+
+Inspirado no **Kossof Drive** do pessoal da Hello Sailor, o The Mover não é clone — é uma homenagem, com alma própria e uma pitada brasileira de gambiarra bem feita!
+
+Características:
+  * 100% analógico com JFETs
+  * Clipping suave, estilo amp saturado
+  * True Bypass (claro!)
+  * Baixíssimo ruído
+  * Som cristalino no limpo ou crunchado quando chamado
+
+-----
+
+===== Fotos e vídeos =====
+Vídeo do pedal teste timbre:
+
+{{youtube>2BFSAwvUK8w?medium}}
+
+[[https://www.youtube.com/watch?v=2BFSAwvUK8w|Assistir no Youtube]]
+
+Foto do pedal The Mover
+
+{{:wiki:20250429_083321.jpg?direct&400|}}
+===== Esquema para montar o seu =====
+Quer meter a mão na solda? Aqui está o esquema completinho pra você:
+
+  * {{ :wiki:the_mover.pdf |Esquema eletrônico The Mover}}
+  * {{ :wiki:kossof_drive.pdf |Esquema eletrônico Kossof Drive}}
+
+Não esquece:
+  * Use JFETs bem casados (isso faz diferença!).
+  * Teste com diferentes amps — você vai se surpreender.
+  * Manda fotos do seu pedal pronto!
+
+Licença: **CC BY-NC-SA** – Pode compartilhar, modificar e montar à vontade, não esquece de citar a gente e dar uma força.
+
+----
+
+Curtiu? Quer trocar uma ideia sobre overdrives, válvulas ou guitarras? participa de [[contato|nosso grupo no whats]] — ou aparece na oficina pra um café e um jam!

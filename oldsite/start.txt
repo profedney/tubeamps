@@ -1,0 +1,53 @@
+====== Tube Amps Wiki ======
+
+Bem-vindo ao **Tube Amps Wiki**, um repositório colaborativo de informações sobre amplificadores valvulados, pedais analógicos e eletrônica vintage. Aqui você encontra esquemas, projetos DIY, tutoriais e muito mais!
+
+===== Navegação =====
+
+====  📂 Tube Amps ====
+  * [[projetos|Projetos DIY]]
+  * [[giannini_amplificadores_valvulados|Esquemas Giannini]]
+  * [[fender|Esquemas Fender]]
+  * [[marshall_tube_amps|Esquemas Marshall]]
+
+====  🎛 Pedais ====
+
+  * [[Matador de Ruidos|Matador de Ruidos (Fonte pedais limpinha)]]
+  * [[Banana Booster|Banana Booster (Booster Valvulado)]]
+  * [[Valvodrive]]
+  * [[Sabbra Cadabra|Sabbra Cadabra (timbre Black Sabbath)]]
+  * [[The Mover|The Mover (Drive JFET)]]
+
+
+====  🔩 Componentes ====
+  * [[tabela_valvulas|Tabela de válvulas]]
+  * [[transformador_saida|Transformadores de saída]]
+  * [[Alto-falantes DIY]]
+
+====  📚 Tutoriais e Curso ====
+  * [[curso_montagem_amplificador_valvulado|Curso de Montagem de Amps Valvulados]]
+  * [[Como Consertar seu Amplificador Valvulado Tube Amp]]
+  * [[Valvulas em 12v ou menos]]
+
+====  📖 História e Cultura ====
+  * [[historia_valvulados|História dos amplificadores valvulados]]
+  * [[Estilos de timbre (British, American)]]
+
+====  🛒 Lojas e Serviços ====
+  * [[lojas_e_servicos|Onde comprar componentes]]
+  * [[Serviços recomendados]]
+
+===== Como Contribuir =====
+
+Este é um projeto colaborativo! Se você tem conhecimento para compartilhar, cadastre-se e ajude a enriquecer o conteúdo da Wiki.
+
+**Dúvidas? Sugestões?** Entre em [[contato|CONTATO]] com a gente!
+
+
+
+
+[[https://tubeamps.com.br]]
+
+[[https://tubeamps.com.br/sobre|Sobre]]
+
+[[https://tubeamps.com.br/wiki/doku.php?id=tubeamps&do=index|Todos os artigos]]

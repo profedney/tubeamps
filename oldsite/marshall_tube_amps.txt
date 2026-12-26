@@ -1,0 +1,278 @@
+====== Marshall Tube Amps Schematics ======
+
+====== Esquemas Amplificadores Marshall Valvulados ======
+
+{{ :marshallamps:20w_1917.pdf |20w_1917.pdf}}
+
+{{ :marshallamps:20w_2019.pdf |20w_2019.pdf}}
+
+{{ :marshallamps:20w_2022.pdf |20w_2022.pdf}}
+
+{{ :marshallamps:25aniv_silverjubilee_25_50w_2550.pdf |25aniv_silverjubilee_25_50w_2550.pdf}}
+
+{{ :marshallamps:25aniv_silverjubilee_25_50w_2554.pdf |25aniv_silverjubilee_25_50w_2554.pdf}}
+
+{{ :marshallamps:25aniv_silverjubilee_50_100w_2555.pdf |25aniv_silverjubilee_50_100w_2555.pdf}}
+
+{{ :marshallamps:30aniv_6100_100w.pdf |30aniv_6100_100w.pdf}}
+
+{{ :marshallamps:30w_5203.pdf |30w_5203.pdf}}
+
+{{ :marshallamps:50w_2204s.pdf |50w_2204s.pdf}}
+
+{{ :marshallamps:50w_5210.pdf |50w_5210.pdf}}
+
+{{ :marshallamps:75w_5275.pdf |75w_5275.pdf}}
+
+{{ :marshallamps:100w_3210.pdf |100w_3210.pdf}}
+
+{{ :marshallamps:150w_3315_5150.pdf |150w_3315_5150.pdf}}
+
+{{ :marshallamps:2000_250w.pdf |2000_250w.pdf}}
+
+{{ :marshallamps:2001_375w.pdf |2001_375w.pdf}}
+
+{{ :marshallamps:9100_2x50w.pdf |9100_2x50w.pdf}}
+
+{{ :marshallamps:9200_2x100w.pdf |9200_2x100w.pdf}}
+
+
+===== A =====
+
+
+artist_30w_3203.pdf
+
+artiste_50w_2040.pdf
+
+
+
+===== B =====
+
+
+
+bass20_20w_5502.pdf
+
+bass_100w_3510.pdf
+
+bass_200w_3520.pdf
+
+bass_600w_3560.pdf
+
+bluesbreaker_reissue_45w_1962.pdf
+
+
+===== D =====
+
+
+
+dbs_200w_7200_72115_72410.pdf
+
+dbs_400w_7400.pdf
+
+
+===== JCM =====
+
+
+
+jcm600_60w_revch.pdf
+
+jcm800_50w_4010.pdf
+
+jcm800_artist_30w_4203.pdf
+
+jcm800_bass_50w_1986.pdf
+
+jcm800_clubncountry_100w_4140.pdf
+
+jcm800_lead_50w_1987.pdf
+
+jcm800_lead_mstvol_50w_2204.pdf
+
+jcm800_lead_mstvol_100w_2203.pdf
+
+jcm800_splitch_50w_2205.pdf
+
+jcm800_splitch_100w_2210.pdf
+
+jcm800_splitch_rev_50w_4210.pdf
+
+jcm800_studio15_15w_4001.pdf
+
+jcm800_superbass_100w_1992.pdf
+
+jcm800_superlead_100w_1959.pdf
+
+jcm800_superlead_100w_1959a.pdf
+
+jcm900_21xx_25xx_100w.pdf
+
+jcm900_25xx_45xx_50w.pdf
+
+jcm900_dualrev_50w_4500.pdf
+
+jcm900_dualrev_100w_4100.pdf
+
+jcm900_slx_50w_2500.pdf
+
+jcm900_slx_100w_2100.pdf
+
+jcm2000_20w_dsl201.pdf
+
+jcm2000_40w_dsl401.pdf
+
+jcm2000_100w_dsl100.pdf
+
+jcm2000_tsl60_60w.pdf
+
+jcm2000_tsl100_100w.pdf
+
+
+===== JMP =====
+
+
+
+jmp_1.pdf
+
+jmp_1930_10w.pdf
+
+jmp_4150_clubncountry_bass_100w.pdf
+
+jmp_bass_50w_1986.pdf
+
+jmp_bass_100w_2099.pdf
+
+jmp_lead_50w_100w.pdf
+
+jmp_lead_50w_1987.pdf
+
+jmp_lead_bass_100w_2196.pdf
+
+jmp_lead_tremolo_100w_1959t.pdf
+
+jmp_masterlead__30w_2199.pdf
+
+jmp_master_pa_50w_2002.pdf
+
+jmp_mastervol_50w_2204u.pdf
+
+jmp_mastervol_100w_2203u.pdf
+
+jmp_mercury_5w_2060.pdf
+
+jmp_organ_50w_1989u.pdf
+
+jmp_pa_50w_1963.pdf
+
+jmp_pa_50w_1985.pdf
+
+jmp_powercell_100w_2150.pdf
+
+jmp_specialist_25w_2046.pdf
+
+jmp_super_bass_100w_1992.pdf
+
+jmp_superlead_100w_1959.pdf
+
+jmp_tremolo_50w_1987tu.pdf
+
+===== JTM =====
+
+
+{{ :marshallamps:jtm30_30w_jtm310.pdf |jtm30_30w_jtm310.pdf}}
+
+{{ :marshallamps:jtm45_first.pdf |jtm45_first.pdf}}
+
+{{ :marshallamps:jtm45_lead_45w.pdf |jtm45_lead_45w.pdf}}
+
+{{ :marshallamps:jtm45_pa_45w.pdf |jtm45_pa_45w.pdf}}
+
+{{ :marshallamps:jtm60_60w_jtm600.pdf |jtm60_60w_jtm600.pdf}}
+
+{{ :marshallamps:jtm100_lead_trem_100w_1959t.pdf |jtm100_lead_trem_100w_1959t.pdf}}
+
+===== K,L,M =====
+
+
+keyboard12_12w_5301_5302.pdf
+
+lead12_12w_3005_5005.pdf
+
+lead20_20w_5002.pdf
+
+major_200w.pdf
+
+major_1966_200w_pa.pdf
+
+major_1967u_lead_200w.pdf
+
+major_1978u_bass_200w.pdf
+
+marshall_18watt_layout.pdf
+
+marshall_18watt_schem.pdf
+
+marshall_2203_reissue.pdf
+
+marshall_lead100_solidstate_2078.pdf
+
+masterlead_30w_5010.pdf
+
+mosfet_100reverbtwin_100w_5213.pdf
+
+mosfet_100w_3210.pdf
+
+===== P =====
+
+
+plexi_superlead_reissue_50w_1987X.pdf
+
+powerbrake.pdf
+
+===== R =====
+
+
+rackmount_2x40w_8004.pdf
+
+rackmount_2x80w_8008.pdf
+
+rackmount_poweramp_9005.pdf
+
+rackmount_preamp_9001.pdf
+
+rackmount_preamp_9004.pdf
+
+reverb12_12w_5205.pdf
+
+===== S =====
+
+
+slp_reissue_100w_1959.pdf
+
+splitchan_rev_50w_5210.pdf
+
+stereochorusrev_2x40w_8240.pdf
+
+stereochorusrev_2x80w_8280.pdf
+
+===== V =====
+
+
+valvestate10_10w_8001_8010.pdf
+
+valvestate20_20w_8020.pdf
+
+valvestate40_40w_8040.pdf
+valvestate80_80w_8080_8100_8412.pdf
+
+valvestatepro120_2x120.pdf
+
+vba400_bass_400w.pdf
+
+vs65r_65w.pdf
+
+vs100r_100w.pdf
+
+vs230r_2x30w_stereochorusrev.pdf
+
+vs265r_2x65w.pdf
+

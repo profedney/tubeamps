@@ -1,0 +1,42 @@
+====== Valvodrive – Overdrive Valvulado de Verdade! ======
+
+Você já deve ter ouvido falar de pedais "valvulados", mas sabemos que são simulações daquele som quente e crocante dos amps valvulados clássicos. Pois é, tem muito pedal por aí se dizendo "tube-like", mas na real não tem nem *um pino* de válvula no circuito. O **Valvodrive** nasceu justamente pra mudar isso.
+
+Criado com carinho, solda e muita persistência pelo professor **Edney Rossi**, o Valvodrive é um overdrive **100% valvulado de verdade**, usando uma válvula **12AU7 real**, brilhando no painel e no som! Nada de simulação digital ou circuitos tentando "imitar" o timbre valvulado: aqui é válvula mesmo, funcionando como nos amplificadores clássicos – só que compactado num pedal pra colocar na sua pedaleira.
+
+===== Por que a 12AU7? =====
+
+A escolha da 12AU7 não foi por acaso. Essa é uma válvula **low-mu**, ou seja, com baixo ganho, o que dá um som mais doce, encorpado e com bastante dinâmica. E o mais legal: ela funciona **muito bem com tensões baixas**, então o pedal roda com uma **fonte simples de 12 volts**, sem precisar de fontes especiais ou esquemas mirabolantes de alta tensão. É plug and play!
+
+===== O som =====
+
+O timbre do Valvodrive é quente, responsivo e **realmente valvulado**. Vai do leve *breakup* até um overdrive encorpado estilo crunch de válvula saturando com força. É o tipo de som que responde à sua pegada: toque leve e ele canta limpo, ataque forte e ele ruge bonito. Ideal pra blues, rock clássico, e qualquer som onde o calor das válvulas faz a diferença.
+
+===== Feito por quem entende – e curte! =====
+
+Esse projeto é resultado de muitos testes de bancada, noites em claro, cafés e guitarras plugadas direto no osciloscópio. Não é clone de nada. É um projeto **original**, feito por um professor, maker, músico e entusiasta da eletrônica valvulada que acredita no poder do som analógico.  
+
+===== Fotos e Vídeos =====
+
+Demonstrações do pedal em ação:  
+
+  * [[https://youtube.com/shorts/CLmwwffvwPg?si=J1A96qXytzJKSAIh|Demonstreação do pedal]]
+
+  * [[https://www.youtube.com/watch?v=2BFSAwvUK8w|Comparativo com outros pedais]]
+
+{{youtube>2BFSAwvUK8w?medium}}
+
+   
+
+
+===== Contato =====
+Gostou? quer o seu? o prof. Edney Rossi Monta um exclusivo pra você por um preço acessivel. Ou você mesmo quer montar? Vamos trocar uma ideia, comprar um kit ou fazer parte da comunidade de valvulados DIY?
+
+**Entre em contato com nossa comunidade:**  
+Nossa comunidade no whatsapp
+
+Email do professor: edneyrossi @ gmail.com
+
+---
+
+**TubeAmps.com.br** – Projetos valvulados feitos com alma, ciência e paixão pela música!

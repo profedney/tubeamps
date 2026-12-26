@@ -1,0 +1,119 @@
+====== Lojas e Serviços Valvulados ======
+
+===== Onde Comprar Valvulas e Componentes? =====
+
+==== Lojas Físicas ====
+
+
+  * [[http://www.multcomercial.com.br|Mult Comercial]]
+
+  *Rua dos Timbiras, 257, São Paulo (Região Sta Ifigênia)
+
+Componentes eletrônicos: Válvulas Eletrônicas, resistores, capacitores, soquetes, potenciometros, alguma coisa de alto falantes para valvulados, muito PTH, alguns SMD, principalmente valores mais "convencionais". É a loja mais conhecida do mercado, e tem imensa variedade de componentes, placas e ferramentas. Tem também um grande catálogo online, o que é uma vantagem dado o atendimento abaixo do padrão na loja física.
+
+ 
+
+  * [[http://www.reidosom.com.br//|Rei do Som]]
+
+  *Av. Celso Garcia, 4218, Tatuapé, São Paulo 
+
+Loja de referencia para eletrônica vintage, boa variedade de Válvulas Eletrônicas, alguma coisa de transformadores de força e saída, Capacitores Variáveis, Dial para receptores valvulados,  resistores, capacitores, soquetes, potenciômetros. O site tem tabela de válvulas e valores.
+
+==== Lojas Online ====
+
+=== Válvulas e Componentes ===
+
+=== Brasil ===
+
+  * Altana (válvulas, kits, componentes) - www.altanatubes.com.br
+  * Dapia (válvulas, kits, componentes) - https://dapia.net.br/  
+  * Multcomercial (válvulas, componentes) - www.multcomercial.com.br
+  * Radio Veio (válvulas) - https://radioveiocomponente.mercadoshops.com.br/
+
+=== Mundo ===
+
+  * Ted Weber - https://www.tedweber.com/
+  * The Tube Store - www.thetubestore.com
+  * Antique Electronic Suppy - www.tubesandmore.com
+  * Farnell - http://www.newark.com/pt-BR/brazil-direct-ship
+  * Mouser - https://br.mouser.com/
+  * Sovtek New Sensor - https://shop.ehx.com/
+  * Digikey - https://www.digikey.com/
+  * Jameco - https://www.jameco.com/
+  * Angela Instruments - http://www.angela.com/
+  * Michael Percy Audio - http://www.percyaudio.com/ 
+  * Tube Depot - https://www.tubedepot.com/
+  * Amplified Parts - https://www.amplifiedparts.com/
+  * CE Dist - https://www.cedist.com/
+
+=== Transformadores ===
+
+
+  * TRL - Transformadores Roberto Lemes https://www.trltransformadores.com/
+  * Linx Audio - http://www.audiolink.com.br/
+  * Tecnotrafo - http://tecnotrafo.ind.br/
+  * Transformadores Líder (Santa Efigênia) http://www.transformadoreslider.com.br/
+  * Transformadores Schatz (Porto Alegre) http://schatz.eng.br/
+  * MR Eletrotécnica (Cotia - Usados pela Palmer) http://www.mreletrotecnica.com.br/
+  * Smithers - https://www.facebook.com/smithersaudio/
+  * Hammond - http://www.hammondmfg.com/5cindex.htm
+  * Peter Dahl - http://www.pwdahl.com/
+  * Classic Tone - http://www.classictone.net/
+  * Lundahl - http://www.lundahl.se/
+  * Mercury - https://www.mercurymagnetics.com/
+
+=== Kits ===
+
+
+  * Ceriatone - http://www.ceriatone.com/
+
+=== Chassis ===
+
+
+Para pequenas quantidades, falar com Edson Bortolli. As empresas metalurgicas normalmente não aceitam pedidos de pequenas quantidades. Normalmente você tem de ter o desenho em Autocad para encomendar Chassis.
+
+  * Draco Laser - http://www.dracolaser.com.br/
+  * SP Laser - http://www.splasercut.com.br/
+  * LGV - http://www.lgv.com.br/
+  * João Ronconi - procure no Facebook[[https://www.facebook.com/joao.ronconi.581]]
+
+=== Painéis, Serigrafia ou Gravações em geral ===
+
+
+Normalmente você vai ter de ter o desenho em formato Corel Draw para que eles possa produzir. Procure "Impressão Digital" ou "Impressão UV" no google. Qualquer empresa que tenha uma impressora UV pode produzir painéis, tanto em metal como em acrílico.
+
+  * Versaprint - http://versa-print.negocio.site/
+  * EasySign - http://www.easysign.com.br/index
+  * Printi - https://www.printi.com.br/placa
+  * Tiago Barreto - https://www.facebook.com/tiago.barretosoares (gravações em relevo)
+
+Gabinetes
+
+  * GSouza Gabinetes – www.gsouzagabinetes.com.br
+  * Rox Stage - http://www.roxstage.com.br/
+
+=====Fabricantes, Luthiers e assistência técnica=====
+
+  * [[http://pt-br.facebook.com/williewalteramps|Willie Walter]]
+
+  *Rua Espanha, 567, Santo André, SP
+
+Fabricante de Amplificadores Valvulados para Guitarra, Contrabaixo e Teclado. Trabalha com potência entre 22 Watts até 300 watts, executa serviços de assistencia técnica e manutenção.
+
+
+
+  * [[http://serranoamps.com|Serrano Amps]]
+
+  *Av. Eng. Alfredo Correa Daudt, 455 - Boa Vista, Porto Alegre - RS
+
+Fabricante de Amplificadores Valvulados para Guitarra, e harmonica (gaita). Executa serviços de assistência técnica e manutenção.
+
+
+
+
+  * [[http://www.facebook.com/Krefta-Amplification-168518186586982/|Krefta Amplification]]
+
+  *Curitiba-PR
+
+Fabricante de Amplificadores Valvulados. Executa serviços de assistência técnica e manutenção.
+

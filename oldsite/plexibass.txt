@@ -1,0 +1,38 @@
+====== PlexiBass ======
+
+
+PlexiBass é um projeto de amplificador totalmente valvulado(All tube amplifier), Open Source Hardware (OSHW), que tem os seguintes requisitos:
+  * Simples e minimalista;
+  * Potência Sonora 20W;
+  * 2 canais sendo:
+  * Canal Bassman baseado no amplificador Bassman da Fender;
+  * Canal Plexi baseado no Plexi da Marshall.
+
+Projeto inicialmente idealizado por Edney Rossi e Henry Martin, com contribuição da comunidade OSHW é disponibilizado ao público de modo que qualquer um pode construir, modificar, distribuir e utilizar.
+
+Este projeto é parte integrante do projeto mãe: 
+[[curso_montagem_amplificador_valvulado|Curso Montagem Amplificador Valvulado (em Vídeo Aulas)]]
+
+Boa montagem handmaders
+
+===== Diagrama de Blocos =====
+
+{{:wiki:blocos_plexibass.png?400|}}
+
+
+
+===== Esquema Pré =====
+
+{{:wiki:schematic_plexibass_plexibass-v20-pre-amp-img.png?400|}}
+
+{{ :wiki:schematic_plexibass_plexibass_v20_-_pre_amp.pdf |}}
+
+===== Unidade Reverb =====
+
+
+Válvula Drive 12AT7 em paralelo
+Impedância de placa 22K (para calculo transformador reverb mola)
+
+
+
+

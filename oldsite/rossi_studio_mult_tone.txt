@@ -1,0 +1,19 @@
+====== Rossi Studio Mult Tone ======
+
+
+{{ :wiki:edited_tube_amp_single_ended_15w_el34_or_6l6gc.pdf |Rossi Studio Mult Tone}}
+
+(Projeto de Edney Rossi)
+
+  * Timbre Britânico ou Americano
+  * Válvulas cambiáveis/substituíveis
+  * Válvula Octal Power: EL34 ou 6L6GC
+  * Válvula Pré: 12AX7, 12AT7, 12AU7
+
+{{youtube>sgtlnD-XsBE?medium}}
+
+
+
+
+
+

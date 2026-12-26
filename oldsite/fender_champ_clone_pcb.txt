@@ -1,0 +1,182 @@
+====== FENDER CHAMP 5F1 CLONE ON PCB ======
+
+{{:wiki:1958_fender_champ_amplifier_front.jpg?200|1958 Fender Champ 5F1 Frente}}
+{{:wiki:1958_fender_champ_amplifier_back.jpg?200|1958 Fender Champ 5F1 Costas}}
+
+Uma das marcas mais aclamadas de amplificadores valvulados é a Fender e um de seus maiores clássicos, o Fender Champ. Estamos projetando uma placa de circuito impresso para fazer um remake dessa maravilha, exitem variações do circuito do Fender Champ, o primeiro circuito foi o Champion com nomeclatura 5B1 de 1948, em 1953 o circuito mudou para 5C1, mas o melhor circuito é o Fender Champ 5F1 com alto falante de 8' introduzido em 1958, este circuito ultra simples usa uma válvula duplo triodo 12AX7 como pré-amplificador e outra válvula pêntodo 6V6GT como amplificador de potência produzindo 5W de potência.
+
+Dentre os circuitos do Fender Champ o modelo 5F1 é o que proporciona maior ganho em amplificação, mantendo ainda sua extrema simplicidade.
+
+===== Esquema Original =====
+{{:wiki:champ_5f1_schem-page-001.jpg?200|Esquema Fender Champ 5F1 Original}}
+
+===== Layout Original =====
+
+{{:wiki:champ_5f1_schem-page-002.jpg?200|Layout Montagem}}
+
+===== Esquema output power =====
+
+{{:schematic_5watt_tube_amps_5f1_-_power_amp_2020-12-10_09-49-42.png?400|}}
+
+===== Esquema PreAmp =====
+
+{{:schematic_5watt_tube_amps_5f1_-_preamp_2020-12-10_09-48-43.png?400|}}
+
+===== Circuito Impresso =====
+
+
+
+
+{{::pcb_5f1.jpg?400|}}
+
+{{:pcb_5f1-2.jpg?400|}}
+
+==== Placa Power ====
+
+{{::pcb_5watt_tube_amps_5f1_-_output_pcb_2020-10-27_08-20-24.png?400|}}
+
+{{:pcb_5watt_tube_amps_5f1_-_output_pcb_2020-10-27_08-20-49.png?400|}}
+
+{{:pcb_5watt_tube_amps_5f1_-_output_pcb_2020-10-27_08-21-19.png?400|}}
+
+==== Placa PreAmp ====
+
+{{::pcb_5watt_tube_amps_-_pcb_2020-12-10_16-03-15.png?400|}}
+
+{{:pcb_5watt_tube_amps_-_pcb_2020-12-10_16-04-30.png?400|}}
+
+{{:pcb_5watt_tube_amps_-_pcb_2020-12-10_16-04-44.png?400|}}
+
+
+
+===== Circuito =====
+
+
+
+===== Lista de Material =====
+
+==== Válvulas (tubes) ====
+
+^ Quant ^ Código ^ Descrição                                  ^
+|   1   | 5Y3GT  | Válvula Diodo                              |
+|   1   | 6V6GT  | Válvula Pêntodo estágio de potencia        |
+|   1   | 12AX7  | válvula duplo triodo pré amplificador      |
+
+==== Capacitores ====
+
+^ Quant ^ Código ^ Descrição                                  ^
+|   2   | 22nF/630V  | Capacitor cerâmico, poliéster ou papel |
+|   2   | 10uF/450V  | Capacitor Eletrolítico                 |
+|   2   | 22uF/450v  | Capacitor Eletrolítico                 |
+
+
+==== Resistores 1/2W ====
+
+^ Quant ^ Código ^ Descrição                                  ^
+|   3   | 1K5        | Resistor                               |
+|   1   | 22K        | Resistor                               |
+|   2   | 68K        | Resistor                               |
+|   2   | 100K       | Resistor                               |
+|   2   | 220K       | Resistor                               |
+|   1   | 1M         | Resistor                               |
+
+==== Resistores 3W ====
+
+^ Quant ^ Código ^ Descrição                                  ^
+|   1   | 10K        | Resistor                               |
+|   1   | 22K        | Resistor                               |
+
+==== Resistores 5W ====
+
+^ Quant ^ Código ^ Descrição                                  ^
+|   1   | 470R       | Resistor                               |
+
+==== Diversos ====
+
+^ Quant ^ Código ^ Descrição                                  ^
+|   1   | pot 1M     | potenciômetro miniatura 1M             |
+|   1   | Chassis    | Chassis                                |
+|   1   | AltoFalante| Alto Falante 5W 8R 10'                 |
+|   1   | Trafo Saída| Transformador Saída 5k x 8R            |
+|   1   | Trafo Força| Trafo in:127/220V out:5Vx3A;6,3Vx2.5A;250Vx75mA     |
+|   1   | Placa      | PCB ou Fenólica                        |
+|   1   | p-fusível  | porta fusível                          |
+|   1   | fuse-2A    | fusível 2A                             |
+|   1   | Chave      | Chave liga/desliga                     |
+|   1   | lamp       | Lampada piloto ligado 220V             |
+|   3   | J-10       | Jack j-10 Stereo                       |
+|   1   | P-10       | Plug P-10 Mono                         |
+|   1   | Chave      | Chave liga/desliga                     |
+
+===== Dados das Válvulas =====
+
+  * Tube: 6V6GT (pentodo)
+  * Filamento: 6.3V x 0.5A x 3.2W
+  * Placa: 250V(315Vmax) x 5.5W (10Wmax)
+  * Impedância carga placa: 5000R
+
+  * Tube: 12AX7 ou ECC83 (duplo triodo)
+  * Filamento: 6.3V x 0.3A x 1.9W
+  * Placa: 250V(300Vmax) x 1W 
+  * Impedância carga placa: 62500R
+
+  * Tube: 5Y3GT (Retificadora duplo diodo, catodo direto)
+  * Filamento: 5V x 2A x 10W
+  * Tensão Retificada: 350V(1000Vmax) x 125mA(400mA max)
+  * Impedância carga placa: 50R
+
+===== Calculo Potencia Transformador Fonte =====
+
+6V6GT = 6,3V x 0,45A
+250V x 0,052A
+
+12AX7 = 6,3V x 0,3A
+250V x 0,002A
+
+5Y3GT = 5V x 2A
+
+==== Potencia Transformador com retificação sólida ====
+
+P= (6,3*0,45 + 250*0,052 + 6,3*0,3 + 250*0,002)*1,2 = 21,87W
+
+==== Potencia Transformador com retificação válvula 5Y3GT ====
+
+P = 21,87 + 5*2 = 31,87W
+
+
+
+
+===== Transformador Saída =====
+
+Entrada: 5k
+Saída:8R x 10W
+
+Substituição por trafo força:
+
+Entrada 220V
+Saída: 9V x 2A
+
+=====Modificações=====
+
+Inserindo um ajuste de bias
+
+{{:adj_cathode_bias.gif|}}
+
+Inserindo Controle de tonalidade
+
+{{::circuito_equalizador.gif|}}
+
+Resposta de frequencia:
+
+{{::resposta.gif|}}
+
+===== Vídeo Aulas da Montagem =====
+
+
+
+[[curso_montagem_amplificador_valvulado|Curso Montagem Amplificador valvulado]] (Vídeo Aulas)
+
+
+
+
+

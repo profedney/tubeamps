@@ -1,0 +1,90 @@
+====== Banana Booster ======
+
+English VErsion : https://www.instructables.com/id/Banana-Booster-True-Tube-Booster/
+
+[[curso_montagem_amplificador_valvulado|Curso Montagem Amplificador valvulado]] (Vídeo Aulas)
+
+
+==== Grupos tira dúvidas, criticas e sujestões: ====
+
+Telegram:
+
+[[https://t.me/+GU3Wzvizsrj9OSoN]]
+
+
+
+====Video Banana Booster====
+
+Video passo a passo da montagem do pedal valvulado banana booster
+
+{{youtube>d2F22jstROs?medium}}
+
+==== Fotos do Banana Booster: ====
+
+{{:wiki:banana_booster_1.jpg?400|}}
+
+{{:wiki:img_3406.jpg?400|}}
+
+
+
+
+
+
+===== Introdução =====
+
+
+Parabéns pela iniciativa em montar seu próprio pedal valvulado. O “Banana Booster” foi um projeto pensado para montadores novatos.
+
+As motivações para montar seu próprio pedal, pode ser aprender na prática sobre eletrônica vintage, montar um aparelho valvulado de excelente qualidade a um baixo custo, sem falar que é muito divertido e prazeroso.
+
+“Banana Booster” é um pedal intensificador de sinal de áudio (booster), trabalhando com baixas tensões, apenas 12V, é muito seguro para marinheiros de primeira viagem. O Banana Booster é disponibilizado em duas versões, um na forma de kit, e outra já montado. O Banana Booster é verdadeiramente valvulado, dizemos verdadeiramente porque existem muitos projetos nomeados tube, valve, etc, que não tem sequer uma válvula.
+
+O Banana pode ser usado para gravações em estúdio, fazendo o link entre sua guitarra, baixo ou microfone para a mesa de som, transformando seu som em “som valvulado”, pode ser usado para “empurrar” seu amplificador valvulado, extraindo dele o verdadeiro overdrive orgânico, rico em harmônicos, e ainda ser usado para transformar seu “Amp solid state”(transistorizado) em um amp “híbrido”(pré valvulado).
+Não tenha receio de montar, se por qualquer motivo, a montagem não funcionar, envie para nós, e nós devolveremos sua montagem funcionando. 
+
+===== Manual de montagem =====
+
+Recomentamos que baixe o {{ :wiki:manual_montagem_banana_booster.pdf |Manual de Montagem do Banana Booster}} e imprima o arquivo pdf para facilitar a montagem.
+
+
+===== Lista de componentes =====
+
+  * 1 caixa montagem, caixa padrão Hammond 1590BB;
+  * 1 jack J-4;
+  * 2 jack J-10 mono ou stereo;
+  * 1 foot switch 3PDT;
+  * 1 Soquete 9 pinos com shield(blindagem);
+  * 1 Valvula 12AU7 (ou 12AT7) (12AX7 não funciona em baixas tensões, não use);
+  * 2 Capacitores 1uF x 50V;
+  * 1 LED;
+  * 1 mini potenciômetro 1M;
+  * 1 mini potenciômetro 100K;
+  * 1 Resistor 220K 1W;
+  * 1 Resistor 100K 1W;
+  * 1 Resistor 1K 1W;
+  * 2 knobs;
+  * 1 fonte 12v 1A;
+  * fiação ou cabos de ligação.
+
+===== Esquema =====
+
+{{:wiki:schematic_banana-booster.png?400|}}
+
+{{ ::esquema_banana_booster.pdf |}}
+
+===== Layout =====
+
+{{:wiki:layout_banana_booster.png?400|}}
+
+{{ ::layout_banana_booster.pdf |}}
+
+===== Vídeo Aulas da Montagem =====
+
+
+
+[[curso_montagem_amplificador_valvulado|Curso Montagem Amplificador valvulado]] (Vídeo Aulas)
+
+
+
+
+

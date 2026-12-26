@@ -1,0 +1,286 @@
+====== Transformador de Saída Valvulado ======
+
+Referência: LENARD AUDIO INSTITUTE. Output Transformers. Disponível em: <http://education.lenardaudio.com/en/14_valve_amps_5.html>. Acesso em: 26 jun. 2018.
+
+O transformador de saída  é o coração de um amplificador valvulado. Dois Tranformadores (Fonte e Saída) são girados 90 graus para  evitar pegar o zumbido induzido do campo magnético externo de rede elétrica. Os transformadores de saída contribuem com a maior parte da distorção em um amplificador de válvula e têm uma largura de banda limitada.
+
+{{:wiki:a14_leak-amp.jpg|}}
+
+Fabricantes de amplificadores valvulados compram transformadores de saída(trafos para os íntimos) de empresas de enrolamento de transformadores comuns(fonte). O enrolamento do transformador é uma extensão da indústria metalúrgica de usinagem. Poucas pessoas que trabalham em empresas de enrolamento de transformadores têm conhecimento de eletrônica ou amplificadores valvulados. A maioria dos fabricantes de amplificadores valvulados tem um entendimento acadêmico básico de trafos de saída, mas geralmente tem um entendimento limitado ou incorreto da física dos transformadores ou como eles são feitos.
+
+Fórmulas acadêmicas para calcular o design de trafos de saída estão disponíveis em muitos livros de texto e sites. 
+
+Os trafos de saída são o custo mais alto e a parte mais trabalhosa em mão-de-obra para fabricação de amplificadores valvulados. Cada trafo de saída, dependendo do tamanho, leva cerca de 1 a 2 horas para enrolar, montar com laminação, aquecida em forno, mergulhada em resina e cozida durante a noite, limpa, pintada, conectores externos conectados, tampas embutidas, embaladas e enviadas para um fabricante de amplificadores valvulados. Uma tarefa tediosa para dizer o mínimo. 
+
+===== Desenho Basico Trafo saída =====
+
+
+Historicamente B+ (ou +B)representa a bateria. B + é a tensão de alimentação para o CT Center Tap dos enrolamentos primários do trafo de saída. A alimentação de 560 Vcc está conectada ao CT (Center Tap) do enrolamento primário. O áudio amplificado das 2 válvulas de saída, push pull está na fase oposta 180 graus. 300VAC + 300VAC = 600V AC está no enrolamento primário.
+
+{{::trafo_design.gif|}}
+
+Dependendo do desenho do trafo, pode haver 2.000 voltas de fio no Primário e 90 voltas para o Enrolamento Secundário. Proporção descendente 22: 1. 600V AC / 22 = 27V AC em um alto-falante 8Ω é 90 Watts.
+
+Os enrolamentos primários e secundários são isolados. O núcleo de ferro é magnetizado pela corrente CA no enrolamento primário e o magnetismo CA é passado para o enrolamento secundário, gerando uma tensão de saída para acionar o alto-falante. Bobina A relação de voltas entre os enrolamentos ajusta a voltagem secundária. Apenas AC pode passar por um transformador. Não é possível que a DC passe por um trafo.
+
+Massa de cobre A massa total de fio de cobre é dividida em 50% a 50% aproximadamente entre primário e secundário. Muitas vezes o primário tem um pouco mais de massa. No exemplo o primário do trafo tem 2.000 voltas de fio fino, enquanto o secundário tem 90 voltas de fio mais grosso.
+
+
+
+===== Núcleo EI e C =====
+
+ 
+
+A maioria dos trafos de potência e saída em amplificadores de válvulas são de construção EI.Finas laminações de aço carbono da EI que são empilhadas juntas para montar o núcleo. Chapas EI ou núcleo C  podem ser usadas para o mesmo tamanho de bobina. Bobinas podem ser abertas ou ter uma divisão central. O núcleo C é aproximadamente 20% mais eficiente em comparação com as lâminas EI orientadas para grãos de melhor qualidade. A forma quadrada das laminações EI não é um eficiente condutor de magnetismo. Uma % do magnetismo induzido é expelida para fora do núcleo e perdida. Um percentual adicional é perdido como correntes parasitas dentro das laminações, o que faz com que as laminações fiquem quentes. Trafos alimentação EI são notavelmente quentes quando tocado. Os núcleos C são um condutor eficiente de magnetismo, mas os núcleos C não têm uma forma quadrada estética e são mais difíceis de montar em um chassi. Os núcleos C são usados ​​principalmente em eletrônica industrial e custavam aproximadamente o dobro do custo de laminação de EI. Hoje, os núcleos C são apenas um pouco mais caros que as laminações EI e não faz sentido não usar o núcleo C de qualidade superior em todos os trafos de saída, incluindo trafos de potência.
+
+{{:wiki:nucleos.jpg|}}
+
+{{:wiki:tipos_nucleos.jpg|}}
+
+Núcleo EI e C
+É essencial encher o espaço da janela com fio de cobre. Depois que o número de voltas é calculado, o arame mais grosso é selecionado para preencher o espaço da janela. Qualquer espaço não preenchido com fio de cobre causa perda de energia magnética, descrita como indutância de vazamento, resultando em desempenho reduzido.
+
+{{:wiki:preenchimento_espaco.jpg|}}
+
+===== Transformador de Força =====
+
+
+O primário é enrolado na bobina primeiro, depois os secundários são enrolados do lado de fora do primário. Existem normas de segurança exigidas para a espessura mínima do isolamento colocado entre os enrolamentos primário e secundário. O trafo de força só funciona com uma tensão primária fixa e frequência (127V AC 60Hz) ou (240V AC 50Hz), dependendo do padrão do país.
+
+
+===== Transformador Saída =====
+
+
+Os Trafos saída funcionam em uma ampla faixa de freqüência e tensão. Os enrolamentos primário e secundário devem ser divididos e entrelaçados. Secundário - Primário - Secundário - Primário, etc. Intercalar o primário e secundário permite que o trafo consiga uma resposta de alta frequência. Como regra geral, quanto maior o número de intercalações primárias e secundárias, melhor a resposta de alta frequência. Um transformador grande aumenta a capacitância entre os enrolamentos, o que causa deslocamento de fase e restringe a resposta de alta frequência. Um trafo menor com menos voltas favorece a resposta de alta frequência.
+
+{{:wiki:comparativo_trafo.jpg|}}
+
+===== Total de voltas =====
+ 
+
+Aumentar o número total de voltas em um trafo de saída aumenta a Indutância (eficiência magnética) que melhora a resposta dos graves. Mas, o aumento do número total de voltas requer uma bitola de fio menor que aumenta a resistência em CC e reduz a potência do trafo, então é necessário bom senso para equilibrar essa relação.
+
+A abordagem tradicional é minimizar o número total de voltas e a massa do núcleo, restringindo a resposta dos graves em favor da melhoria da resposta de alta frequência. O argumento para justificar essa abordagem, é que minimizar o tamanho do núcleo e o número total de voltas também minimiza o deslocamento de fase da manutenção de capacitância cruzada para um mínimo, que permite que uma quantidade maior de realimentação Negativa seja aplicada melhorando, assim, a distorção. Os amplificadores valvulados faziam parte da era do vinil, onde os graves profundos faziam com que a agulha saltasse do registro. A maioria dos amplificadores valvulados HiFi possuíam um filtro para reduzir o sub-baixo. A maioria dos alto falantes eram aproximadamente 6 dB a 10 dB mais eficientes que a maioria dos alto-falantes de hoje. Alguns poucos Watts falavam muito alto.
+
+===== Indutância =====
+
+A razão real para minimizar o tamanho do trafo de saída foi e é minimizar o custo de fazer o trafo. Uma indutância de 20 Henries é freqüentemente insuficiente. 40 Henries ou mais é necessário para uma saída de trafo para fornecer potência máxima abaixo de 40Hz. A indutância matemática pode ser calculada academicamente, mas no mundo real, a física da indutância em transformador de saída não é um valor fixo. Para uma saída de gama completa, o objetivo é obter o máximo de indutância possível, independentemente do que o número acadêmico acaba sendo.
+
+Nas freqüências graves, o Fs (ressonância fundamental)do alto falante aumenta para aproximadamente 20 a 30Ω. Os amplificadores de válvulas têm naturalmente uma alta impedância de saída e a tensão de saída aumentará automaticamente na tentativa de manter a potência constante no alto-falante. À medida que a Voltagem de saída aumenta, especialmente em alta potência, um trafo sem Indutância suficiente para as freqüências graves pode facilmente saturar criando uma distorção intensa. Para evitar a saturação do núcleo, o primário deve ter o número máximo de volta e a massa do núcleo deve ser a maior possível para um determinado tamanho de chassi, ou seja quanto maior e mais pesado o transformador de saída melhor.
+
+Antigamente, na era dasválvulas válvulas, os materiais eram caros em relação a mão de obra. Um trafo de saída para um amplificador valvulado de 100 Watts custava aproximadamente 10 a 20 dólares em grandes lotes US $ 5 para materiais, US $ 5 para mão de obra e pouco lucro. A maioria dos trafos de saída eram então do tamanho mínimo, feito a partir dos materiais menos caros. Apenas alguns amplificadores de válvulas Hi-end tiveram saídas de produção feitas com materiais de melhor qualidade.
+
+===== Camada de papel =====
+
+
+
+O enrolamento de transformadores de saída para amplificadores valvulados usaram principalmente o fio de cobre esmaltado, de menor custo e menor tensão, e o papel espesso impregnado entre cada camada de enrolamento. As camadas de papel permitiram que o trafo fosse enrolado em alta velocidade por máquinas automáticas, reduzindo o trabalho e mantendo os custos sob controle. O mau isolamento do papel e o revestimento pobre de esmalte no fio ocasionavam vazamento de tensão entre as camadas.
+
+Altas tensões extremas são geradas através do enrolamento primário se o alto-falante estiver desconectado enquanto a música estiver tocando. Flashover entre enrolamentos foi um grande problema com amplificadores de guitarra com válvulas.
+
+Uma porcentagem desproporcional do espaço da janela é consumida pelo isolamento da camada de papel que limita o número total de voltas para permitir que o transformador tenha indutância suficiente para obter uma boa resposta de graves. Com um espaço de janela restrito, o fio tem que ser mais fino, o que causa mais perdas na resistência DC do fio. O espaço ocupado pelo isolamento de papel espesso provoca indutância de vazamento, reduzindo a eficiência do trafo.
+
+{{:wiki:trafo_moderno.jpg|}}
+
+===== Materiais modernos =====
+ 
+
+Isolamento de mylar, Kapton e Nomax de poliéster fino de alta voltagem, incluindo fio esmaltado de alta voltagem (usado em motores elétricos) estava prontamente disponível a partir de meados da década de 1960. O uso desses materiais isolantes de alta qualidade não requer camadas de papel entre cada camada de enrolamento. Atuais isolantes à alta voltagem são usados apenas entre enrolamentos primários e secundários, minimizando o espaço ocupado pelo isolamento, permitindo que a massa máxima de fio de cobre preencha o espaço da janela.
+
+===== Onde estão os bons trafos de saída? =====
+
+
+Pouquíssimos fabricantes de amplificadores valvulados tinham conhecimento da física do design de trafos de saída, portanto os isolamentos de maior qualidade e o fio revestido com esmalte de alta tensão, incluindo os núcleos C, eram raramente usados. A produção de trafos foi feita com um orçamento reduzido e, quando a tecnologia de estado sólido chegou, a era da tecnologia de válvulas chegou ao fim.
+
+Hoje, um trafo de saída para um amplificador valvulado de 100 Watts é de aproximadamente US $ 50 a US $ 100 para materiais, US $ 100 + mão de obra, 100% + lucro. Preço final de aproximadamente US $ 200 a US $ 600. Mas por causa dos mitos, crenças, mágicas e alquimias em torno de marcas e componentes antigos, muitos transformadores em produção ainda são feitos usando os mesmos métodos e materiais de baixo custo que no passado.
+
+===== Tipos de bobinamentos =====
+
+Na maioria dos trafos de saída, os enrolamentos são enrolados na bobinadeira. Intercalar os enrolamentos primário e secundário permite que o trafo consiga uma resposta de alta frequência. Os enrolamentos primários estão conectados em série. Os enrolamentos secundários são conectados principalmente em paralelo. Os enrolamentos secundários geralmente têm derivações para ajustar a impedância de saída para alto-falantes de 8Ω ou 4Ω.
+
+===== Enrolamentos em camadas =====
+
+
+Uma trafo de saída barato, usado em muitos amplificadores de guitarra valvulados, terá 2 primários com um único secundário entre os primários (P1, S, P2,) ou terá 3 secundarios intercalados entre as 2 primários. 
+(S, P1, S, P2, S,) como mostrado.
+
+{{:wiki:enrolamento_em_camadas.jpg|}}
+
+Um melhor trafo de saída terá 4 primários com 3 secundários intercalados entre os primários 
+(P1, S, P2, S, P3, S, P4,).
+
+{{:wiki:coneccao_cruzada.gif|}}
+
+Alguns trafos de alta qualidade podem ter até 8 primários intercalados com 7 a 9 secundários. Quanto maior o número de enrolamentos primários e secundários, melhor será a resposta de alta frequência, assim como maior o tempo necessário para fabricar a bobina.
+
+===== Bobinamento balanceado =====
+
+
+4 enrolamentos primários são ligados em série. P1 é o primeiro enrolamento no interior da bobina, enquanto P4 é o último enrolamento do lado de fora da bobina. P1 e P4 são referidos como enrolamentos externos, porque os outros enrolamentos estão no meio.
+
+Conexão cruzada dos enrolamentos primários são alternadamente conectados em série em torno dos secundários (externo P1 - interno P3 - interno P2 - externo P4). A cruzamento alternado que conecta os enrolamentos primários permite que a física dos trafos seja equilibrada para a corrente magnética induzida e ela distribuída igualmente nos enrolamentos secundários.
+
+O objetivo é equilibrar (o mais próximo possível) os enrolamentos secundários primários (igualmente) em ambos os lados do CT de Tap Central. No entanto, o equilíbrio não pode ser perfeito, porque os diâmetros interno e externo (circunferência) dos enrolamentos são diferentes. O comprimento do fio e a resistência DC de P4 são maiores que P1. Aumentar o número de intercalações primárias e secundárias tem sido a abordagem tradicional para melhorar o equilíbrio e o desempenho de um produto de saída.
+
+{{:wiki:a14_tranny-split-bobbin.jpg|}}
+
+Bobina Balanceada 
+
+Os enrolamentos totalmente balanceado podem ser alcançados tomando uma abordagem lateral de como a bobina é enrolada. 2 Primários e 3 secundários são enroladas em cada metade de uma bobina dividida. Isto dá um total de 4 primárias e 6 secundárias. Os enrolamentos primários são conectados em série em lados opostos da bobina dividida 
+(P1, P2, CT, P3, P4). Assim como o núcleo C baixo poucos transformadores de saída são construídos usando essa abordagem lateral.
+
+Essa abordagem lateral de usar uma bobina dividida para obter uma saída totalmente balanceada foi, e é vista pelos fabricantes de transformadores como um verdadeiro mistério. Possivelmente porque pouquíssimos projetistas eletrônicos, participam diretamente do projeto e da construção de transformadores de saída de valvulados.
+
+===== Transformador de saída de 27Kg =====
+
+
+Sim, você leu certo, um transformador de 27kg é possivelmente a maior trafo de saída já construído. Este trafo foi construído por razões experimentais. A Indutância foi maior do que o equipamento de teste pôde medir. O trafo é capaz de fornecer 1.000 Watts abaixo de 10Hz. No entanto, a aplicação prática é para 4 KT88s em push push paralelo de 200 Watts. Este grande trafo de saída pode ser fabricado por os entusiastas de válvulas que desejam ter o amplificador de válvula sub-bass ativo.
+
+{{:wiki:a14_tranny-bass.jpg|}}
+
+===== Enrolamentos em Pi =====
+ 
+
+A letra grega Π é o símbolo dos enrolamentos do transformador que são girados em 90 graus em uma bobina.  Enrolamentos Π são montados em sanduíche. Um amplificador valvulado experimental com trafo de saída com bobina Pi. O projeto final tinha 8 Primarios intercalado entre 9 Secundários. As trafos em Pi são 100% simetricamente balanceados e têm uma resposta de alta freqüência 2X maior do que uma trafo convencional de saída em camadas.
+
+{{:wiki:a14_tranny-pi.jpg|}}
+
+===== Transformador Pi =====
+
+
+O enrolamento Pi é comumente usado em trafos de núcleo de ferrite que transferem energia a freqüências muito altas, como visto nas fontes chaveadas e nos amplificadores Rf. Enrolamento pi também é o método perfeito para construir transformador de saída para áudio valvulado. Sabemos que os trafos de saída de enrolamento Pi não são encontrados em amplificadores valvulados comerciais. Possivelmente o motivo é o alto custo de ferramentas e montagem. Além disso, o marketing de produtos audiófilos, particularmente os amplificadores valvulados, é impulsionado por nomes de marcas, nostalgia, romântismo e mitos, não por engenharia ou desempenho.
+
+
+===== Trafo toroidal de graves e medios =====
+
+
+ Os trafos de saída toroidais estão sendo usados ​​em alguns amplificadores valvulados. No passado, as trafos toroidais eram 2x mais caros do que as trafos EI devido ao alto custo das máquinas de enrolamento toroidal. Hoje, a mão de obra é mais cara em comparação com o custo de uma máquina de enrolamento toroidal. Muitas empresas de enrolamento de transformadores agora têm máquinas toroidais. EI e Toroidal agora são aproximadamente o mesmo custo para construir.
+
+{{:wiki:a14_tranny-toroid3.jpg|}}
+
+As trafos toroidais têm um acoplamento magnético superior entre enrolamentos. Mas, um núcleo toroidal pode facilmente saturar em baixas freqüências, criando uma distorção intolerável. Portanto, a massa do núcleo toroidal tem que ser maior do que um EI tranny convencional (para mesma potencia) para evitar qualquer chance de saturação do núcleo. Os núcleos toroidais não perdoam qualquer desequilíbrio de áudio DC ou AC nos enrolamentos primários. Ambas as válvulas de saída devem ser perfeitamente polarizadas com exatamente a mesma corrente e ter exatamente o mesmo ganho quando acionadas. Se estas condições forem satisfeitas, um trafo toroidal será superior ao convencional de EI.
+
+
+
+===== Torre valvulada 4 vias =====
+
+
+Neste exemplo existem 5 amplificadores Ultra lineares de 100 Watts usando KT88s. Os 2 amplificadores na parte inferior do chassi são paralelos para dar 200 Watts. O chassi é dividido no centro. Um lado do chassi (lado esquerdo da foto) é a fonte de alimentação. A fonte de alimentação também usa trafo de núcleo toroidal. O outro lado do chassi (lado direito da foto) são os trafo de saída toroidais.
+
+{{:wiki:torre_valvulada.jpg|}}
+
+
+Foto direita mostra trafos de saídas e crossover ativo →
+
+De cima para baixo foto da direita
+
+Trafo de alta frequência (5kHz - 50kHz) → 
+Abaixo estão os 2 trafos de saídas de médios O trafo de baixo grande (na base do chassi) é capaz de 5Hz ↓
+
+Os 3 pequenos trafos toroidais montados acima do grande trafo de saída de graves são para filtrar o B + (choque de filtro)
+
+De cima para baixo foto da esquerda
+
+← Foto esquerda mostra o lado oposto da fonte de alimentação do chassi.
+
+↑ O pequeno trafo da fonte toroidal (+ -20V e + -100V) destina-se aos circuitos de crossover e de controle (bias) das válvulas de saída KT88.
+
+Abaixo do pequeno toroide superior está o toróide de potência e o choque de filtro dos filamentos de 12,6 Vcc.
+
+← Os dois trafos toroidais grandes criam a fonte de 560V B +. A fonte B + é construída a partir de suprimentos de 3 X 188V em série.
+
+↓ embaixo esta o gerenciamento de power on.
+
+Massa total 60Kg aprox.
+
+
+Os crossovers ativos de 4 vias são de estado sólido para garantir que um sinal simétrico perfeito sem distorção seja fornecido às válvulas de saída. Cada KT88 possui monitoração de LED duplo para permitir que a corrente quiescente através dos KT88s seja calibrada.
+
+
+===== Aplicação Trafo de saída =====
+
+
+
+Os amplificadores de válvulas requerem válvulas de saída perfeitamente combinadas para proporcionar o melhor desempenho. Isso é semelhante a ter pistões balanceados em um motor de veículo. É essencial que a corrente quiescente através das válvulas de saída seja calibrada exatamente. Um resistor de 10R é colocado em série com cada cátodo. A tensão para as grades é ajustada de modo que 500mV apareça em cada resistor de 10R. 500mV em 10R é 50mA. As válvulas são então acionadas a plena potência e a corrente através das válvulas aumentará para aproximadamente 150mA. Ambas as válvulas devem ser perfeitamente iguais nas condições de potência quiescente e plena. Qualquer desequilíbrio de corrente entre as válvulas fará com que o núcleo de ferro do transfador seja parcialmente magnetizado em CC. A Indutância será reduzida, a resposta dos graves será diminuída e o núcleo irá saturar facilmente nas frequências graves.
+
+===== Tetrodo =====
+ 
+
+Muitos amplificadores de válvulas HiFi antigos e quase todos os amplificadores de válvulas de guitarra são configurados na operação Tetrode. Na operação do tetrodo, as Telas das válvulas de saída são conectadas a uma segunda tensão de alimentação filtrada B + da fonte de alimentação.
+
+{{:wiki:a14_tranny-tetrode.gif|}}
+
+===== Amplificador à válvula tetrodo =====
+
+
+O primário do trafo de saída é conectado aos ânodos das válvulas de potência. Trafo projetado para operação Tétrodo só precisa de 3 fios do primário. CT Center Tap para a fonte B + e 2 fios para os ânodos. Trafos projetados para operação de tétrodo (amplificadores de guitarra) são freqüentemente feitos da forma mais barata possível. No entanto, existem exceções.
+
+Os trafos de saída ultra linear projetados para aplicação Ultra linear são geralmente feitos com materiais da mais alta qualidade e possuem múltiplas intercalações secundárias primárias. As telas das válvulas de saída estão conectadas aos enrolamentos primários. Ultra linear fornece a mesma potência alta que a configuração de Tétrodo com potência superior e desempenho de intermodulação do que uma configuração Triodo. A fonte de alimentação para amplificadores Ultra lineares deve ser de alta regulação, suave e livre de oscilações.
+
+{{:wiki:a14_tranny-ul.gif|}}
+
+===== Amplificador valvulado ultra linear =====
+
+
+O texto acadêmico original afirmava que as grades G2 deveriam ser conectadas a uma posição de tap de 42% do enrolamento primário, para atingir a potência máxima. O texto original se refere apenas a gráficos e não leva em consideração como uma saída de trafo é acionada. É difícil conseguir mecanicamente uma simetria perfeita com 42% de posições de tap em ambos os lados do tap central. No entanto, 50% podem ser facilmente alcançados. Se um trade off tiver que ser feito, a simetria mecânica dos enrolamentos primários deve vir primeiro. Além disso, a diferença teórica entre 42% e 50% é pequena demais para que qualquer diferença auditiva ou medida seja detectada.
+
+===== Parâmetros do Trafo saída =====
+
+
+Os valores de distorção e a resposta de freqüência dos amplificadores da válvula são freqüentemente especificados em 1 Watt. A maioria dos trafos de saída pode facilmente atingir uma largura de banda de 20Hz a 20kHz a 1 Watt. Mas essa largura de banda raramente é alcançada com potência total. A resposta de baixa frequência em potência máxima é diretamente proporcional ao número de voltas primárias e massa do núcleo de ferro.
+
+{{:wiki:a14_tranny-bandwidth.gif|}}
+===== Largura de banda trafo de saída =====
+
+
+Acima de 2kHz, o núcleo de ferro tem pouco efeito. A resposta de altas freqüências é diretamente dependente do entrelaçamento dos enrolamentos primário e secundário. No entanto, se o trafo tem um grande núcleo e um grande número de voltas primárias permitindo alcançar sub-graves em potência máxima, então a grande área dos enrolamentos causa maior capacitância entre primário e secundário, o que restringe a resposta de alta frequência. Portanto, um pequeno núcleo com menos voltas favorece a resposta de alta frequência.
+
+===== Transformador de 100 watts de saída =====
+
+
+ A bobina e o núcleo na foto certa são para um trafo de saída de 100 watts, núcleo de 1,5 polegadas (uma polegada e meia) com uma pilha de aproximadamente 2 polegadas. Massa aprox 3kg. A maioria dos trafos de saída deste tamanho tem aproximadamente 2.000 voltas primárias. Com técnica de enrolamento habilidosa e compactando o arame firmemente, as voltas primárias podem ser aumentadas para 2.500 ou 3.000. A resistência total DC do primário não deve exceder 100R, o fio de 0,36mm ou maior pode ser usado. Os enrolamentos secundários paralelos podem ter 1,1 mm ou 1,2 mm. Resistência DC Secundária aprox. 0,1R.
+
+
+
+Não há uma maneira de enrolar um trafo perfeito. Existem algumas pessoas altamente qualificadas que enrolam trafos e terão várias técnicas para alcançar o objetivo. A indutância do trafo variará dependendo da massa e da qualidade do núcleo, e do número de enrolamentos primários. O objetivo é que a indutância seja a mais alta possível. A foto abaixo é uma lista de fórmulas básicas para aqueles que desejam fazer transições de saída.
+
+===== Cálculos de trafos de saída =====
+
+
+Veja essa excelente matéria de como calcular o transformador de saída para seu valvulado [[projeto_transformador_saida|Cálculo de transformador de saída]].
+
+===== Relação de impedância =====
+
+
+"A taxa de impedância é o quadrado da relação de voltas"
+Entender a relação de Impedância entre primário e secundário é difícil para aqueles que são técnicos e quase impossíveis de entender para aqueles que não são. Espero que esta explicação facilite para qualquer um que esteja interessado.
+
+O texto acadêmico declara que um par de KT88s na classe AB, de uma tensão de alimentação B + 560V, fornecerá 100 Watts. Sob essa condição, a impedância primária de saída é indicada como 4k5Ω. A Impedância de 4k5Ω é uma figura acadêmica e representa a maior placa para placa de Impedância que permitirá a obtenção de 100 Watts. (Plate to Plate significa simplesmente ânodo para ânodo). Este valor acadêmico de 4k5Ω assume 100% de eficiência de transformador com perdas zero.
+
+Um par de KT88s raramente atingirá 100 Watts no mundo real. A média é de 80 a 90 Watts. Além disso, a placa para placa Impedância pode variar entre 3kΩ a 5kΩ com pouca mudança para a potência disponível.
+
+Nossa amostra de trafo de saída tem 4 enrolamentos primários (600 voltas por enrolamento) num total de 2.400 voltas.
+
+4k5Ω placa para placa / 8Ω alto-falante = 562,5. √562,5 = razão de 23,7 voltas. 
+2,400 voltas primárias / 23,7 = 101 voltas secundárias.
+
+Esse processo acadêmico exige que a fórmula seja repetida várias vezes para cada mudança no cálculo. Outra maneira de ver este processo é através da matemática relacionada com a física trafo de saída. A relação de tensão entre primário e secundário é a mesma que a relação de espiras.
+
+Uma regra geral para amplificadores de válvulas classe AB push pull. A tensão RMS no enrolamento primário é de 1,1 x B + tensão de alimentação (com potência máxima).
+
+1,1 x 560 V CC = 616 Vca 
+100 Watts em um alto-falante de 8Ω = 28V RMS 
+Relação 616/28 = 22 voltas. 
+2.400 voltas primárias / 22 = 109 voltas secundárias.
+
+Há uma pequena diferença de 8 voltas secundárias entre os dois cálculos. Esta segunda fórmula não olha para a placa para placa Impedância. Portanto, qual cálculo é mais prático de usar? Ao inverter o último cálculo de uma relação de 22: 1 voltas, pela primeira fórmula, podemos ver o que a placa refletida para placa Impedância foi reduzida para -
+
+22 x 22 x 8Ω = 3,872Ω placa a placa Impedância.
+
+Uma diferença na relação de voltas (23,7: 1) (22: 1) resulta em uma pequena diferença de 8 voltas secundárias. Essa pequena diferença provoca uma grande mudança na placa refletida acadêmica para a placa Impedância.
+
+Impedância do alto-falante Z A foto à direita mostra que um alto-falante de 8Ω tem uma Impedância média bem acima de 8Ω. Os alto-falantes HiFi de duas e três vias tentam manter a impedância total o mais próxima possível de 8Ω. Além disso, os conectores dos condutores adicionam resistência extra.
+
+Os trafos de saída não são 100% eficientes. Perdas do núcleo, vazamento de indutância, resistência DC do fio de cobre, todos contribuem para o aumento da placa refletida global para placa Impedância, maior do que a figura acadêmica. Portanto, a segunda fórmula representa de perto as condições do mundo real. No entanto, é aconselhável estar familiarizado com ambas as abordagens e cruzar cada método.
+
+Referência: LENARD AUDIO INSTITUTE. Output Transformers. Disponível em: <http://education.lenardaudio.com/en/14_valve_amps_5.html>. Acesso em: 26 jun. 2018.

@@ -1,0 +1,13 @@
+====== Projetos Comunidade Tube Amps ======
+
+Inicie seu projeto e conte com a colaboração da Comunidade Tube Amps
+
+[[Matador de Ruídos para pedais de guitarra]]
+
+[[Projeto transformador saída|Como projetar transformador saída valvulado]]
+
+[[transformador_saida|Teoria dos Transformadores de Saída]]
+
+[[fender_champ_clone_pcb|Fender Champ 5F1 clone on PCB]]
+
+[[Timbre britânico(British tone) El34 single ended]]

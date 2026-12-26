@@ -1,0 +1,13 @@
+===== Single Ended timbre britânico (British tone) =====
+
+Alto ganho com El34 na saída
+
+
+Esquema1 (ax84):
+
+{{:ax84_m217.gif?200|}}
+
+Esquema2(se plex):
+
+{{:seplex_v2.jpg?200|}}
+

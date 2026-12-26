@@ -1,0 +1,29 @@
+====== Sabbra Cadabra DIY – Overdrive/Distortion inspirado no Tony Iommi ======  
+
+O **Sabbra Cadabra DIY** é um pedal artesanal projetado para recriar o icônico timbre de **Tony Iommi**, guitarrista do **Black Sabbath** e um dos pioneiros do Heavy Metal. Inspirado na combinação do **amplificador valvulado Laney** e do **Dallas Rangemaster Treble Booster**, este pedal oferece uma sonoridade quente, agressiva e encorpada, perfeita para riffs pesados e solos cortantes.  
+
+===== Circuito e Funcionamento =====  
+O projeto utiliza **transistores JFET** para simular o comportamento das válvulas do amplificador Laney, garantindo uma resposta dinâmica e orgânica. Além disso, um circuito baseado no **Rangemaster** impulsiona o sinal, adicionando definição e presença.  
+
+Uma modificação interessante é o controle **Range**, que permite ajustar a tonalidade do booster, variando de um realce tradicional de agudos até um **booster transparente**, tornando o pedal ainda mais versátil.  
+
+===== Características Principais =====  
+  * **Simulação de Amp Valvulado**: Circuito baseado no Laney de Tony Iommi, recriado com JFETs.  
+  * **Treble Booster Integrado**: Inspirado no Dallas Rangemaster, com ajuste de frequência no controle **Range**.  
+  * **Timbre Clássico do Black Sabbath**: Graves encorpados, médios presentes e agudos definidos.  
+  * **Projeto DIY Artesanal**: Ideal para quem gosta de construir seus próprios pedais e explorar modificações.  
+
+O **Sabbra Cadabra DIY** é uma excelente opção para guitarristas que buscam o **timbre clássico do Sabbath** e para entusiastas da eletrônica que desejam entender a construção de um pedal que simula um amplificador valvulado dentro de uma pequena caixa.  
+
+===== Esquema: =====
+
+{{ ::sabbra_cadabra_handmades.pdf |}}
+
+===== Vídeo: =====
+
+
+Acesse vídeo no Youtube:
+
+https://www.youtube.com/watch?v=9e9cSBeZQhs
+
+{{youtube>9e9cSBeZQhs?medium}}

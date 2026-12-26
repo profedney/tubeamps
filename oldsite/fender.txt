@@ -1,0 +1,455 @@
+====== Fender Tube Amps Schematics ======
+
+====== Esquemas Amplificadores Fender Valvulados ======
+
+
+﻿{{ :fenderamps:57_twin_amp.pdf |57_twin_amp.pdf}}
+
+{{ :fenderamps:59_bassman_manual.pdf |59_bassman_manual.pdf}}
+
+{{ :fenderamps:63_reverb_manual.pdf |63_reverb_manual.pdf}}
+
+{{ :fenderamps:65_deluxe_reverb_manual.pdf |65_deluxe_reverb_manual.pdf}}
+
+{{ :fenderamps:65_super_reverb.pdf |65_super_reverb.pdf}}
+
+{{ :fenderamps:93_super_concert.pdf |93_super_concert.pdf}}
+
+{{ :fenderamps:400ps.pdf |400ps.pdf}}
+
+{{ :fenderamps:1946_pro.pdf |1946_pro.pdf}}
+
+===== B =====
+
+
+{{ :fenderamps:bandmaster_5e7_schem.pdf |bandmaster_5e7_schem.pdf}}
+
+{{ :fenderamps:bandmaster_6g7a_schem.pdf |bandmaster_6g7a_schem.pdf}}
+
+{{ :fenderamps:bandmaster_6g7_schem.pdf |bandmaster_6g7_schem.pdf}}
+
+{{ :fenderamps:bandmaster_aa763.pdf |bandmaster_aa763.pdf}}
+
+{{ :fenderamps:bandmaster_ab763_schem.pdf |bandmaster_ab763_schem.pdf}}
+
+{{ :fenderamps:bandmaster_ac568_schem.pdf |bandmaster_ac568_schem.pdf}}
+
+{{ :fenderamps:bandmaster_reverb_aa1069_schem.pdf |bandmaster_reverb_aa1069_schem.pdf}}
+
+{{ :fenderamps:bandmasterreverb_aa270_schem.pdf |bandmasterreverb_aa270_schem.pdf }}
+
+{{ :fenderamps:bandmasterreverb_aa768_schem.pdf |bandmasterreverb_aa768_schem.pdf}}
+
+{{ :fenderamps:bassman_5b6_schem.pdf |bassman_5b6_schem.pdf}}
+
+{{ :fenderamps:bassman_5e6.pdf |bassman_5e6.pdf}}
+
+{{ :fenderamps:bassman_5e6a_schem.pdf |bassman_5e6a_schem.pdf}}
+
+{{ :fenderamps:bassman_5f6a_schem.pdf |bassman_5f6a_schem.pdf}}
+
+{{ :fenderamps:bassman_5f6_schem.pdf |bassman_5f6_schem.pdf}}
+
+{{ :fenderamps:bassman_6g6a_schem.pdf |bassman_6g6a_schem.pdf}}
+
+{{ :fenderamps:bassman_6g6b_schem.pdf |bassman_6g6b_schem.pdf}}
+
+{{ :fenderamps:bassman_6g6_schem.pdf |bassman_6g6_schem.pdf}}
+
+{{ :fenderamps:bassman_10_schem.pdf |bassman_10_schem.pdf}}
+
+{{ :fenderamps:bassman_100_schem.pdf |bassman_100_schem.pdf}}
+
+{{ :fenderamps:bassman_135_schem.pdf |bassman_135_schem.pdf}}
+
+{{ :fenderamps:bassman_aa165_schem.pdf |bassman_aa165_schem.pdf}}
+
+{{ :fenderamps:bassman_aa270_schem.pdf |bassman_aa270_schem.pdf}}
+
+{{ :fenderamps:bassman_aa371_schem.pdf |bassman_aa371_schem.pdf}}
+
+{{ :fenderamps:bassman_aa864_schem.pdf |bassman_aa864_schem.pdf}}
+
+{{ :fenderamps:bassman_ab165_schem.pdf |bassman_ab165_schem.pdf}}
+
+{{ :fenderamps:bassman_sf_schem.pdf |bassman_sf_schem.pdf}}
+
+{{ :fenderamps:bassmansuper_cfa7002_schem.pdf |bassmansuper_cfa7002_schem.pdf}}
+
+{{ :fenderamps:blues_deluxe.pdf |blues_deluxe.pdf}}
+
+{{ :fenderamps:blues_deville.pdf |blues_deville.pdf}}
+
+{{ :fenderamps:blues_jr.pdf |blues_jr.pdf}}
+
+{{ :fenderamps:bronco_ab764_schem.pdf |bronco_ab764_schem.pdf}}
+
+
+===== C =====
+
+
+{{ :fenderamps:cbs_45w_mstrvol_pullsw_super-pro-bmstr_rev.pdf |cbs_45w_mstrvol_pullsw_super-pro-bmstr_rev.pdf}}
+
+{{ :fenderamps:cbs_70w_mstrvol_pullsw_super-pro-bmstr_rev.pdf |cbs_70w_mstrvol_pullsw_super-pro-bmstr_rev.pdf}}
+
+{{ :fenderamps:champ_5c1_schem.pdf |champ_5c1_schem.pdf}}
+
+{{ :fenderamps:champ_5e1_schem.pdf |champ_5e1_schem.pdf}}
+
+{{ :fenderamps:champ_5f1_schem.pdf |champ_5f1_schem.pdf}}
+
+{{ :fenderamps:champ_12_schem.pdf |champ_12_schem.pdf}}
+
+{{ :fenderamps:champ_25_se.pdf |champ_25_se.pdf}}
+
+{{ :fenderamps:champ_aa764_schem.pdf |champ_aa764_schem.pdf}}
+
+{{ :fenderamps:champ_cbs.pdf |champ_cbs.pdf}}
+
+{{ :fenderamps:concert_ii_83.pdf |champ_II.pdf}}
+
+{{ :fenderamps:champ_super.pdf |champ_super.pdf}}
+
+{{ :fenderamps:champ_vibro_aa764_schem.pdf |champ_vibro_aa764_schem.pdf}}
+
+{{ :fenderamps:concert_6g12a_schem.pdf |concert_6g12a_schem.pdf}}
+
+{{ :fenderamps:concert_6g12_schem.pdf |concert_6g12_schem.pdf}}
+
+{{ :fenderamps:concert_aa763.pdf |concert_aa763.pdf}}
+
+{{ :fenderamps:concert_ii_83.pdf |concert_ii_83.pdf}}
+
+{{ :fenderamps:custom_vibrolux_manual.pdf |custom_vibrolux_manual.pdf}}
+
+===== D =====
+
+
+{{ :fenderamps:deluxe_5e3_schem.pdf |deluxe_5a3_schem.pdf}}
+
+{{ :fenderamps:deluxe_5b3_schem.pdf |deluxe_5b3_schem.pdf}}
+
+{{ :fenderamps:deluxe_5c3_schem.pdf |deluxe_5c3_schem.pdf}}
+
+{{ :fenderamps:deluxe_5d3_schem.pdf |deluxe_5d3_schem.pdf}}
+
+{{ :fenderamps:deluxe_5e3a_layout.pdf |deluxe_5e3a_layout.pdf}}
+
+{{ :fenderamps:deluxe_5e3_schem.pdf |deluxe_5e3_schem.pdf}}
+
+{{ :fenderamps:deluxe_6g3_schem.pdf |deluxe_6g3_schem.pdf}}
+
+{{ :fenderamps:deluxe_ab763_schem.pdf |deluxe_ab763_schem.pdf}}
+
+{{ :fenderamps:deluxe_reverb_aa763_schem.pdf |deluxe_reverb_aa763_schem.pdf}}
+
+{{ :fenderamps:deluxe_ab763_schem.pdf |deluxe_reverb_ab763_schem.pdf}}
+
+{{ :fenderamps:deluxereverb_ab868_schem.pdf |deluxereverb_ab868_schem.pdf}}
+
+{{ :fenderamps:deluxe_reverb_boost_schem.pdf |deluxe_reverb_boost_schem.pdf}}
+
+
+{{ :fenderamps:dual_professional.pdf |dual_professional.pdf}}
+
+{{ :fenderamps:dualshowmanreverb_aa270_schem.pdf |dualshowmanreverb_aa270_schem.pdf}}
+
+{{ :fenderamps:dualshowmanreverb_aa769_schem.pdf |dualshowmanreverb_aa769_schem.pdf}}
+
+===== F =====
+
+
+{{ :fenderamps:fender_30_schem.pdf |fender_30_schem.pdf}}
+
+{{ :fenderamps:fender_63_ri_vibroverb_schem.pdf |fender_63_ri_vibroverb_schem.pdf}}
+
+{{ :fenderamps:fender_75_schem.pdf |fender_75_schem.pdf}}
+
+{{ :fenderamps:fender_86redknob_dualshowman_schem.pdf |fender_86redknob_dualshowman_schem.pdf}}
+
+{{ :fenderamps:fender_140_schem.pdf |fender_140_schem.pdf}}
+
+{{ :fenderamps:fender_bandmaster_ad1269.pdf |fender_bandmaster_ad1269.pdf}}
+
+{{ :fenderamps:fender_bantambass_cfa7003.pdf |fender_bantambass_cfa7003.pdf}}
+
+{{ :fenderamps:fender_bassman20.pdf |fender_bassman20.pdf}}
+
+{{ :fenderamps:fender_bassman50.pdf |fender_bassman50.pdf}}
+
+{{ :fenderamps:fender_bassman60.pdf |fender_bassman60.pdf}}
+
+{{ :fenderamps:fender_bassman70.pdf |fender_bassman70.pdf}}
+
+{{ :fenderamps:fender_bassman_ac568.pdf |fender_bassman_ac568.pdf}}
+
+{{ :fenderamps:fender_bronco_aa764.pdf |fender_bronco_aa764.pdf}}
+
+{{ :fenderamps:fender_concert_ab763.pdf |fender_concert_ab763.pdf}}
+
+{{ :fenderamps:fender_deluxe_aa763.pdf |fender_deluxe_aa763.pdf}}
+
+{{ :fenderamps:fender_deluxereverb_a1172.pdf |fender_deluxereverb_a1172.pdf}}
+
+{{ :fenderamps:fender_deluxereverb_a1270_schem.pdf |fender_deluxereverb_a1270_schem.pdf}}
+
+{{ :fenderamps:fender_pa_horn_crossover.pdf |fender_pa_horn_crossover.pdf}}
+
+{{ :fenderamps:fender_quadreverb_100w_nomstrvol.pdf |fender_quadreverb_100w_nomstrvol.pdf}}
+
+{{ :fenderamps:fender_reverb_fr1000.pdf |fender_reverb_fr1000.pdf}}
+
+{{ :fenderamps:fender_single_showman_ab568.pdf |fender_single_showman_ab568.pdf}}
+
+{{ :fenderamps:fender_ultralinear_pro_rev.pdf |fender_ultralinear_pro_rev.pdf}}
+
+{{ :fenderamps:fender_vibrochamp_ab764.pdf |fender_vibrochamp_ab764.pdf}}
+
+{{ :fenderamps:fender_vibrolux_6g11-a.pdf |fender_vibrolux_6g11-a.pdf}}
+
+{{ :fenderamps:frontman15g.pdf |frontman15g.pdf}}
+
+
+===== H =====
+
+
+
+{{ :fenderamps:harvard_5f10_schem.pdf |harvard_5f10_schem.pdf}}
+
+{{ :fenderamps:harvard_6g10_schem.pdf |harvard_6g10_schem.pdf}}
+
+{{ :fenderamps:hotrod_deluxe.pdf |hotrod_deluxe.pdf}}
+
+{{ :fenderamps:hotrod_deville.pdf |hotrod_deville.pdf}}
+
+{{ :fenderamps:leslie_16_18_adapter.pdf |leslie_16_18_adapter.pdf}}
+
+{{ :fenderamps:musicmaster_bass_schem.pdf |musicmaster_bass_schem.pdf}}
+
+===== P =====
+
+
+{{ :fenderamps:pa100.pdf |pa100.pdf}}
+
+{{ :fenderamps:pa100rev.pdf |pa100rev.pdf}}
+
+{{ :fenderamps:pa135.pdf |pa135.pdf}}
+
+{{ :fenderamps:princeton.pdf |princeton.pdf}}
+
+{{ :fenderamps:princeton_5b2_schem.pdf |princeton_5b2_schem.pdf}}
+
+{{ :fenderamps:princeton_5c2_schem.pdf |princeton_5c2_schem.pdf}}
+
+{{ :fenderamps:princeton_5d2_schem.pdf |princeton_5d2_schem.pdf}}
+
+{{ :fenderamps:princeton_5e2_schem.pdf |princeton_5e2_schem.pdf}}
+
+{{ :fenderamps:princeton_5f2a_schem.pdf |princeton_5f2a_schem.pdf}}
+
+{{ :fenderamps:princeton_5f2_schem.pdf |princeton_5f2_schem.pdf}}
+
+{{ :fenderamps:princeton_6g2_schem.pdf |princeton_6g2_schem.pdf}}
+
+{{ :fenderamps:princeton_aa964_schem.pdf |princeton_aa964_schem.pdf}}
+
+{{ :fenderamps:princeton_rev_boostpedal.pdf |princeton_rev_boostpedal.pdf}}
+
+{{ :fenderamps:princeton_reverb_aa1164_schem.pdf |princeton_reverb_aa1164_schem.pdf}}
+
+{{ :fenderamps:princetonreverb_b1270_schem.pdf |princetonreverb_b1270_schem.pdf}}
+
+{{ :fenderamps:princeton_rev_gz34_aa1164.pdf |princeton_rev_gz34_aa1164.pdf}}
+
+princeton_rev_II_boost.pdf
+
+{{ :fenderamps:pro_5b5_schem.pdf |pro_5b5_schem.pdf}}
+
+{{ :fenderamps:pro_5c5_schem.pdf |pro_5c5_schem.pdf}}
+
+{{ :fenderamps:pro_5d5_schem.pdf |pro_5d5_schem.pdf}}
+
+{{ :fenderamps:pro_5e5a_schem.pdf |pro_5e5a_schem.pdf}}
+
+{{ :fenderamps:pro_5e5_schem.pdf |pro_5e5_schem.pdf}}
+
+{{ :fenderamps:pro_6g5a_schem.pdf |pro_6g5a_schem.pdf}}
+
+{{ :fenderamps:pro_6g5_schem.pdf |pro_6g5_schem.pdf}}
+
+{{ :fenderamps:pro_aa763_schem.pdf |pro_aa763_schem.pdf}}
+
+{{ :fenderamps:pro_ab763_schem.pdf |pro_ab763_schem.pdf}}
+
+{{ :fenderamps:pro_jr.pdf |pro_jr.pdf}}
+
+{{ :fenderamps:pro_reverb_aa165_schem.pdf |pro_reverb_aa165_schem.pdf}}
+
+{{ :fenderamps:pro_reverb_aa1069_schem.pdf |pro_reverb_aa1069_schem.pdf}}
+
+{{ :fenderamps:proreverb_aa270_schem.pdf |proreverb_aa270_schem.pdf}}
+
+{{ :fenderamps:proreverb_aa1009_schem.pdf |proreverb_aa1009_schem.pdf}}
+
+{{ :fenderamps:proreverb_ab668_schem.pdf |proreverb_ab668_schem.pdf}}
+
+{{ :fenderamps:prosonic.pdf |prosonic.pdf}}
+
+{{ :fenderamps:pro_tube.pdf |pro_tube.pdf}}
+
+{{ :fenderamps:ps160.pdf |ps160.pdf}}
+
+{{ :fenderamps:ps300.pdf |ps300.pdf}}
+
+===== R =====
+
+
+{{ :fenderamps:reverb_6g15_schem.pdf |reverb_6g15_schem.pdf}}
+
+{{ :fenderamps:reverb_sf_schem.pdf |reverb_sf_schem.pdf}}
+
+{{ :fenderamps:rumble_bass.pdf |rumble_bass.pdf}}
+
+===== S =====
+
+
+{{ :fenderamps:showman_6g14a.pdf |showman_6g14a.pdf}}
+
+{{ :fenderamps:showman_6g14_schem.pdf |showman_6g14_schem.pdf}}
+
+{{ :fenderamps:showman_aa763_schem.pdf |showman_aa763_schem.pdf}}
+
+{{ :fenderamps:showman_ab763_schem.pdf |showman_ab763_schem.pdf}}
+
+{{ :fenderamps:showman_ac568_schem.pdf |showman_ac568_schem.pdf}}
+
+{{ :fenderamps:showmanreverb_aa768_schem.pdf |showmanreverb_aa768_schem.pdf}}
+
+{{ :fenderamps:stage_112se.pdf |stage_112se.pdf}}
+
+{{ :fenderamps:studio_bass_200w_schem.pdf |studio_bass_200w_schem.pdf}}
+
+{{ :fenderamps:super5e4_g-ee.pdf |super5e4_g-ee.pdf}}
+
+{{ :fenderamps:super_5b4_LAYOUT.pdf |super_5b4_LAYOUT.pdf}}
+
+{{ :fenderamps:super_5c4_schem.pdf |super_5c4_schem.pdf}}
+
+{{ :fenderamps:super_5d4_schem.pdf |super_5d4_schem.pdf}}
+
+{{ :fenderamps:super_5e4a_schem.pdf |super_5e4a_schem.pdf}}
+
+{{ :fenderamps:super_5f4_schem.pdf |super_5f4_schem.pdf}}
+
+{{ :fenderamps:super_6g4a_schem.pdf |super_6g4a_schem.pdf}}
+
+{{ :fenderamps:super_6g4_schem.pdf |super_6g4_schem.pdf}}
+
+{{ :fenderamps:super_60_rack.pdf |super_60_rack.pdf}}
+
+{{ :fenderamps:super_112_schem.pdf |super_112_schem.pdf}}
+
+{{ :fenderamps:super_amp.pdf |super_amp.pdf}}
+
+{{ :fenderamps:super_reverb_aa270_schem.pdf |super_reverb_aa270_schem.pdf}}
+
+{{ :fenderamps:super_reverb_aa763_schem.pdf |super_reverb_aa763_schem.pdf}}
+
+{{ :fenderamps:super_reverb_aa1069_schem.pdf |super_reverb_aa1069_schem.pdf}}
+
+{{ :fenderamps:super_reverb_ab568_schem.pdf |super_reverb_ab568_schem.pdf}}
+
+{{ :fenderamps:super_reverb_ab763_schem.pdf |super_reverb_ab763_schem.pdf}}
+
+{{ :fenderamps:super_twin_180w_schem.pdf |super_twin_180w_schem.pdf}}
+
+{{ :fenderamps:super_twin_reverb_180w_schem.pdf |super_twin_reverb_180w_schem.pdf}}
+
+===== T =====
+
+
+{{ :fenderamps:the_twin.pdf |the_twin.pdf}}
+
+{{ :fenderamps:tonemaster.pdf |tonemaster.pdf}}
+
+{{ :fenderamps:tremolux_5e9a_schem.pdf |tremolux_5e9a_schem.pdf}}
+
+{{ :fenderamps:tremolux_5g9_schem.pdf |tremolux_5g9_schem.pdf}}
+
+{{ :fenderamps:tremolux_6g9a_h-fa.pdf |tremolux_6g9a_h-fa.pdf}}
+
+{{ :fenderamps:tremolux_6g9b_schem.pdf |tremolux_6g9b_schem.pdf}}
+
+{{ :fenderamps:tremolux_5g9_schem.pdf |tremolux_6g9_d-fa.pdf}}
+
+{{ :fenderamps:tremolux_aa763_schem.pdf |tremolux_aa763_schem.pdf}}
+
+{{ :fenderamps:tremolux_ab763_schem.pdf |tremolux_ab763_schem.pdf}}
+
+{{ :fenderamps:twin_5c8_schem.pdf |twin_5c8_schem.pdf}}
+
+{{ :fenderamps:twin_5d8_schem.pdf |twin_5d8_schem.pdf}}
+
+{{ :fenderamps:twin_5e8.pdf |twin_5e8.pdf}}
+
+{{ :fenderamps:twin_5e8a_schem.pdf |fenderamps:twin_5e8a.pdf}}
+
+{{ :fenderamps:twin_5e8a_schem.pdf |twin_5f8a_schem.pdf}}
+
+{{ :fenderamps:twin_5f8_schem.pdf |twin_5f8_schem.pdf}}
+
+{{ :fenderamps:twin_6g8_schem.pdf |twin_6g8_schem.pdf}}
+
+{{ :fenderamps:twin_reverb_aa270_schem.pdf |twin_reverb_aa270_schem.pdf}}
+
+{{ :fenderamps:tremolux_aa763_schem.pdf |twin_reverb_aa763_schem.pdf}}
+
+{{ :fenderamps:tremolux_ab763_schem.pdf |twin_reverb_ab763_schem.pdf}}
+
+
+{{ :fenderamps:twin_reverb_sf_100_schem.pdf |twin_reverb_sf_100_schem.pdf}}
+
+{{ :fenderamps:twin_reverb_sf_135_schem.pdf |twin_reverb_sf_135_schem.pdf}}
+
+
+
+===== V =====
+
+
+{{ :fenderamps:vibrasonic.pdf |vibrasonic.pdf}}
+
+{{ :fenderamps:vibrasonic_5g13_schem.pdf |vibrasonic_5g13_schem.pdf}}
+
+{{ :fenderamps:vibrasonic_6g13a_schem.pdf |vibrasonic_6g13a_schem.pdf}}
+
+{{ :fenderamps:vibratone_manual.pdf |vibratone_manual.pdf}}
+
+{{ :fenderamps:vibro_king_manual.pdf |vibro_king_manual.pdf}}
+
+{{ :fenderamps:vibrolux_5e11_schem.pdf |vibrolux_5e11_schem.pdf}}
+
+{{ :fenderamps:vibrolux_5f11_schem.pdf |vibrolux_5f11_schem.pdf}}
+
+{{ :fenderamps:vibrolux_6g11_schem.pdf |vibrolux_6g11_schem.pdf}}
+
+{{ :fenderamps:vibrolux_aa763.pdf |vibrolux_aa763.pdf}}
+
+{{ :fenderamps:vibrolux_ab763_schem.pdf |vibrolux_ab763_schem.pdf}}
+
+{{ :fenderamps:vibrolux_reverb_aa270_schem.pdf |vibrolux_reverb_aa270_schem.pdf}}
+
+{{ :fenderamps:vibroluxreverb_aa964_schem.pdf |vibroluxreverb_aa964_schem.pdf}}
+
+{{ :fenderamps:vibroluxreverb_ab568_schem.pdf |vibroluxreverb_ab568_schem.pdf}}
+
+{{ :fenderamps:vibroverb_6g16_schem.pdf |vibroverb_6g16_schem.pdf}}
+
+{{ :fenderamps:vibroverb_aa763_schem.pdf |vibroverb_aa763_schem.pdf}}
+
+{{ :fenderamps:vibroverb_ab763_schem.pdf |vibroverb_ab763_schem.pdf}}
+
+===== W =====
+
+
+{{ :fenderamps:white_model80.pdf |white_model80.pdf}}
+

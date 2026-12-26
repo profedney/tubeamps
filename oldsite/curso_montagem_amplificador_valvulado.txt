@@ -1,0 +1,26 @@
+====== Curso Montagem Amplificador Valvulado (em Vídeo Aulas) ======
+
+**Dúvidas? Sugestões?** Entre em [[contato|CONTATO]] com a gente!
+===== Alto falante e Marcenaria Caixa Acústica =====
+
+
+[[Alto Falante DIY]]
+
+===== Nível 1 (Iniciante) =====
+
+Montagem pedal valvulado
+
+[[banana_booster|Banana Booster]]
+
+===== Nível 2 (Iniciante/Intermediário) =====
+Montagem Amplificador Valvulado Single Ended até 5W
+
+[[fender_champ_clone_pcb|5Watt]]
+
+===== Nível 3 (Intermediário) =====
+Montagem Amplificador Valvulado Single Ended 20W
+
+[[PlexiBass|PlexiBass]]
+
+
+

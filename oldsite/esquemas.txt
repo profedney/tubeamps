@@ -1,0 +1,41 @@
+====== Esquemas de Valvulados ======
+
+===== (Tube Amps Schematics) =====
+
+
+
+
+
+
+===== Esquemas de Amplificadores Valvulados brasileiros =====
+
+[[Valvulados BR]]
+
+[[Giannini Amplificadores Valvulados]]
+
+{{ :wiki:tremendao.jpg??nolink&250 |}}
+
+
+===== Esquemas Clássicos =====
+
+[[fender|Fender Tube Amps]]
+
+{{ :wiki:fender_bassman.jpg??nolink&200 |}}
+
+[[Marshall Tube Amps]]
+
+{{ :wiki:marshall_plexi_carousel_1_1.jpg??nolink&200 |}}
+
+
+===== Projetos da Comunidade Tube Amps =====
+
+[[Fender Champ clone pcb]]
+
+[[MyAmp]] 
+
+(amplificador Valvulado controlado por Smartphone)
+
+[[Rossi Studio Mult Tone]]
+
+(Timbre Britânico ou Americano 6L6GC ou EL34)
+

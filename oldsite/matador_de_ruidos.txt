@@ -1,0 +1,25 @@
+====== Matador de Ruídos ======
+
+
+
+🎸 Como eliminar ruídos nas Fontes de Pedais de Guitarra com o Matador de Ruídos 🎸
+
+
+
+Você está cansado dos ruídos irritantes que atrapalham sua experiência musical? Não se preocupe mais! Vamos te ajudar a resolver esse problema de uma vez por todas.
+
+O Matador de Ruídos, um circuito projetado para filtrar os ruídos indesejados e garantir uma energia limpa e estável para o seu pedal de guitarra.
+
+O Matador de Ruídos funciona, com o uso do CI 7809 e capacitores adequados para a filtragem de tensão e ruídos de alta frequência. Com componentes simples e acessíveis, você poderá construir seu próprio Matador de Ruídos e desfrutar de um som limpo e cristalino em suas performances musicais.
+
+{{:wiki:esquema_matador_ruidos.png|}}
+
+===== Vídeo: =====
+
+https://youtu.be/9h8v0eBOMDA?si=pcGoQWCds52i2XeH
+
+{{youtube>9h8v0eBOMDA?medium}}
+
+
+
+

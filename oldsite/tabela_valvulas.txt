@@ -1,0 +1,110 @@
+====== Tabela Válvulas Comuns ======
+
+===== Duplo Triodo áudio =====
+
+
+^ Código      ^ Ganho ^ mA Placa ^ V Placa ^ R Placa ^ W Placa ^ KOhm Rp ^ KOhm Rg ^ KOhm Rk ^
+| 12AX7/ECC83 | 100   |    1,2   | 250     | 62,5K   | 1       |         |         |         |
+| 5751        |  70   |    1,0   | 250     | 58,0K   | 1       |         |         |         |
+| 12AT7/ECC81 |  60   |   10,0   | 250     |  7,7K   | 2,5     |         |         |         |
+| 12AZ7A      |  59,95|   10,0   | 250     | 10,9K   | 1,5     |         |         |         |
+| 12AY7       |  43,75|    3,0   | 250     | 22,8K   | 1,5     |         |         |         |
+| 12AV7       |  40,8 |   18,0   | 150     |  4,8K   | 2,7     |         |         |         |
+| 12BH7A      |  17,05|   11,5   | 250     |  5,3K   | 3,5     |         |         |         |
+| 12AU7/Ecc82 |  16,94|   10,5   | 250     |  4,8K   | 2,75    |         |         |         |
+
+Alimentação Filamento = 6,3V-300mA/12,6V-150mA
+
+mA Filamento (12AV7) = 450mA
+
+mA Filamento (12BH7A) = 600mA
+
+
+===== Pêntodo Tétrodo de saída (Classe A - Single Ended) =====
+
+
+^ Código  ^ Tipo  ^ Placa ^ G2   ^ G1/bias ^ Iplaca ^ Ig2   ^ PCarga ^ RCarga ^ THD ^ transc ^ Soquete ^filamento  ^
+| 6V6GT   |tétrodo| 250V  | 250V | -12,5V  | 45mA   | 4,5mA | 4,5W   | 5000Ω  | 8%  | 4100µ℧ |8 pinos |6,3Vx0,45A |       
+|El84/6BQ5|pêntodo| 250V  | 250V | -7,3V   | 48mA   | 5,5mA | 5,7W   | 5200Ω  | 10% |11300µ℧ |9 pinos |6,3Vx0,76A |
+|6L6/6P3S |tétrodo| 250V  | 250V | -14V    | 72mA   | 5mA   | 6,5W   | 5000Ω  | 11% | 6000µ℧ |8 pinos |6,3Vx0,9A  |
+|6L6GC    |tétrodo| 350V  | 250V | -18V    | 54mA   | 2.5mA | 10,8W  | 4200Ω  | 15% | 5200µ℧ |8 pinos |6,3Vx0,9A  |
+|EL34/6CA7|pêntodo| 265V  | 250V | -13,5V  |100mA   |14,9mA | 10W    | 2000Ω  | 10% |11000µ℧ |8 pinos |6,3Vx1,5A  |
+|6550/kt88|tétrodo| 400V  | 225V | -16,5V  | 87mA   | 4mA   | 20W    | 3000Ω  |13,5%| 9000µ℧ |8 pinos |6,3Vx1,6A  |
+
+
+===== Válvulas Soviéticas =====
+
+Esta é uma lista de tubos soviéticos e russos e seus equivalentes americanos/europeus.
+
+==== Retificadores ====
+  * 5Ц3С (5C3S) - 5AS4A, 5U4G, GZ31
+  * 5Ц4С (5C4S) - 5Z4, 5Z4G, GZ30
+  * 6Ц5С (6C5S) - 6X5GT, EZ35
+
+==== Triodes ====
+  * 2С4С (2S4S) - 2A3
+  * 6С1П (6S1P) - 9002
+  * 6С2П (6S2P) - 6J4, EC98
+  * 6С2С (6S2S) - 6J5GT
+  * 6С4С (6S4S) - 6B4G
+  * 6С5С (6S5S) - 6C5GT
+  * 6С20С (6S20S) - 6BK4
+  * 6С51Н (6S51N) - 7586
+  * 6С52Н (6S52N) - 7895
+  * 6С53Н (6S53N) - EC1010
+  * 6Ф5П (6F5P) - 6GV8, ECL85
+
+==== Duplo triodo ====
+  * 6Н2П (6N2P) - 6AX7
+  * 6Н3П (6N3P) - 6AQ8, 6JX8, 396A, 6C51, ECC42
+  * 6Н3П-Е (6N3P-E) - 5670, 6385
+  * 6Н5С (6N5S) - 6AS7G
+  * 6Н7С (6N7S) - 6N7
+  * 6Н8С (6N8S) - 6SN7GT, ECC32
+  * 6Н9С (6N9S) - 6SL7GT, ECC35
+  * 6Н10С (6N10S) - 6SC7
+  * 6Н13С (6N13S) - 6080
+  * 6Н14П (6N14P) - 6CW7, ECC84
+  * 6Н15П (6N15P) - 6J6, ECC91
+  * 6Н23П (6N23P) - 6DJ8, ECC88
+  * 6Н23П-ЕВ (6N23P-EV) - 6922
+  * 6Н24П (6N24P) - 6FC7, ECC89
+  * 6Н27П (6N27P) - 6GM8, ECC86
+
+  * Não existem válvulas soviéticas equivalentes a 12AU7, 12AT7, 12AY7 ou 12AX7.  
+  Uma solução é usar válvulas semelhantes, mas é necessário mudar a pinagem, como no caso do 6N2P para 12AX7.
+
+==== Sharp Cutoff Pentodes ====
+  * 6Ж1П (6J1P) - 6AK5, 6F32, EF95
+  * 6Ж1П-Е (6J1P-E) - 5654
+  * 6Ж2П (6J2P) - 6AS6, 5725
+  * 6Ж3 (6J3) - 6SH7
+  * 6Ж3П (6J3P) - 6AG5, EF96
+  * 6Ж4 (6J4) - 6AC7
+  * 6Ж4П (6J4P) - 6AU6A, EF94, 7543
+  * 6Ж5П (6J5P) - 6AH6
+  * 6Ж9П (6J9P) - E180F, 6688
+  * 6Ж11П (6J11P) - E280F
+  * 6Ж32П (6J32P) - EF86, 6267
+  * 6Ж40П (6J40P) - 6ET6, EF98
+  * 6Ж51П (6J51P) - 6EJ7, EF184
+
+==== Power Tetrodes and Pentodes ====
+  * 6П3С (6P3S) - 6L6GT
+  * 6П6С (6P6S) - 6V6GT
+  * 6П14П (6P14P) - 6BQ5, EL84, N709
+  * 6П14П–ЕВ (6P14P-EV) - 7189
+  * 6П27С (6P27S) - 6CA7, EL34
+  * 6П31С (6P31S) - 6CM5, EL36
+  * 6П33П (6P33P) - 6CW5, EL86
+  * 6П36С (6P33S) - 6GB5, EL500
+  * 6Ф6С (6F6S) - 6F6GT
+  * Г-807 (G-807) - 807
+
+==== Triodes and Pentodes combos ====
+  * 6Ф1П (6F1P) - 6BL8, ECF80
+  * 6Ф3П (6F3P) - 6BM8, ECL82
+  * 6Ф4П (6F4P) - 6DQ8, 6DX8, ECL84
+  * 6Ф5П (6F5P) - 6GV8, ECL85
+
+{{:soviet-tubes-pic.png?400|}}
